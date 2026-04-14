@@ -1,0 +1,7 @@
+name: acme-infra-tech
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+description: Acme Tech Platform Spoke Infrastructure — Pulumi TypeScript
+

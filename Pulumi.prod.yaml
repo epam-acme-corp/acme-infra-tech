@@ -1,0 +1,7 @@
+config:
+  acme-infra-tech:environment: prod
+  acme-infra-tech:vnetCidr: 10.7.0.0/16
+  acme-infra-tech:hubResourceGroupName: rg-acme-hub-prod
+  acme-infra-tech:hubVnetName: vnet-acme-hub-prod
+  acme-infra-tech:hubVnetId: /subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-acme-hub-prod/providers/Microsoft.Network/virtualNetworks/vnet-acme-hub-prod
+encryptionsalt: v1:vVXmhHO29ds=:v1:j7qSIg8V2K9n6Uuo:fNNAXdsNgArmGGOE606CkLsNKVy1OA==
