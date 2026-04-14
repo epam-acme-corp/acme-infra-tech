@@ -16,6 +16,14 @@ const subscriptionId =
 export const hubVnetId =
   config.get("hubVnetId") ??
   `/subscriptions/${subscriptionId}/resourceGroups/${hubResourceGroupName}/providers/Microsoft.Network/virtualNetworks/${hubVnetName}`;
+export const hubFirewallPrivateIp = config.get("hubFirewallPrivateIp") ?? "10.0.1.4";
+export const hubAcrResourceId =
+  config.get("hubAcrResourceId") ??
+  `/subscriptions/${subscriptionId}/resourceGroups/${hubResourceGroupName}/providers/Microsoft.ContainerRegistry/registries/acracmehubprod`;
+export const hubKeyVaultUri = config.get("hubKeyVaultUri") ?? "https://kv-acme-hub-prod.vault.azure.net/";
+export const opcoPlatformGroupObjectId = config.get("opcoPlatformGroupObjectId") ?? "11111111-1111-1111-1111-111111111111";
+export const opcoReadOnlyGroupObjectId = config.get("opcoReadOnlyGroupObjectId") ?? "22222222-2222-2222-2222-222222222222";
+export const namespaceUserGroupObjectIds = config.getObject<Record<string, string>>("namespaceUserGroupObjectIds") ?? {};
 
 export const tags = {
   environment,
@@ -39,5 +47,6 @@ export const subnetCidrs = {
   privateEndpoints: "10.7.17.0/24",
 };
 
-export const namespaceNames = ["github-runners", "observability", "infra-platform"];
-
+export const namespaceNames = ["github-runners", "observability", "infra-platform"] as const;
+export const databasePrivateEndpointCidrs = [subnetCidrs.privateEndpoints];
+export const databaseEgressPorts = [443];

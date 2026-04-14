@@ -1,6 +1,9 @@
 import { aksCluster } from "./aks";
 import { cosmosAccount, cosmosSqlDatabase } from "./cosmos";
 import { infraPlatformIdentity, observabilityIdentity, runnersIdentity } from "./identities";
+import "./ingress";
+import "./networkPolicies";
+import "./rbac";
 import { snetAksSystem, snetAksWorkload, snetDatabases, snetPrivateEndpoints, vnet } from "./network";
 import { hubToSpokePeering, spokeToHubPeering } from "./peering";
 import { resourceGroup } from "./resourceGroup";
@@ -33,4 +36,3 @@ export const vnetPeeringIds = {
   spokeToHub: spokeToHubPeering.id,
   hubToSpoke: hubToSpokePeering.id,
 };
-

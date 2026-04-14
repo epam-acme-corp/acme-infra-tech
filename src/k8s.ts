@@ -2,7 +2,7 @@ import * as k8s from "@pulumi/kubernetes";
 import { kubeconfig } from "./aks";
 import { namespaceNames } from "./config";
 
-const provider = new k8s.Provider("aks-provider", {
+export const provider = new k8s.Provider("aks-provider", {
   kubeconfig,
 });
 
@@ -21,4 +21,3 @@ export const namespaces = namespaceNames.map(
       { provider },
     ),
 );
-
