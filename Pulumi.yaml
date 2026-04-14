@@ -5,3 +5,5 @@ runtime:
     typescript: true
 description: Acme Tech Platform Spoke Infrastructure — Pulumi TypeScript
 
+backend:
+  url: azblob://pulumi-state
